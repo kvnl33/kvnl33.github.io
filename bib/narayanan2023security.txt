@@ -1,10 +1,11 @@
 @article{narayanan2023security,
   author={Narayanan, Arvind and Lee, Kevin},
-  journal={IEEE Security & Privacy}, 
-  title={Security Policy Audits: Why and How}, 
+  journal={IEEE Security \& Privacy}, 
+  title={{Security Policy Audits: Why and How}}, 
   year={2023},
   volume={21},
   number={2},
   pages={77-81},
-  doi={10.1109/MSEC.2023.3236540}
+  publisher={{Institute of Electrical and Electronics Engineers (IEEE)}},
+  doi={10.1109/MSEC.2023.3236540},
 }
