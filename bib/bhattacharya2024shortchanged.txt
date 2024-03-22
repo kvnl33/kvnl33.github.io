@@ -1,0 +1,12 @@
+@inproceedings{bhattacharya2024shortchanged,
+  author = {Arkaprabha Bhattacharya and Kevin Lee and Vineeth Ravi and Jessica Staddon and Rosanna Bellini},
+  title = {Shortchanged: Uncovering and Analyzing Intimate Partner Financial Abuse in Consumer Complaints},
+  year = {2024},
+  month = may,
+  doi = {10.1145/3613904.3642033},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  booktitle = {Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems (CHI '24)},
+  numpages = {20},
+  location = {Honolulu, HI, USA},
+}
